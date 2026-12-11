@@ -4,7 +4,7 @@
 
 ### 🚀 AI • Data Science • Intelligent Systems
 
-- 🎓 3rd Year CSE Student (Data Science Specialization)
+- 🎓  CSE Student (Data Science Specialization)
 - 🤖 Passionate about AI, ML, NLP & Automation
 - ☁️ OCI AI Certified
 - 🌱 Currently exploring APIs, scalable AI systems & automation workflows
