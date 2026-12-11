@@ -42,23 +42,7 @@
 ![VS_Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-FA0F00?style=for-the-badge&logo=jupyter&logoColor=white)
 
----
 
-# 📌 Featured Projects
-
-## 🧾 Resume Builder & Analyzer
-🔹 NLP-powered resume analysis system with resume improvement insights.
-
-## 🐶🐱 Dog vs Cat CNN Classifier
-🔹 Deep learning image classification project built using TensorFlow.
-
-## 💬 Sentiment Analysis of Amazon Echo Reviews
-🔹 NLP + ML based sentiment prediction on customer reviews.
-
-## 🎯 Student Placement Prediction System
-🔹 Machine learning model predicting placement outcomes using academic & skill metrics.
-
----
 
 # 🏆 Certifications
  
